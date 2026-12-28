@@ -1,18 +1,19 @@
-# My-Portfolio
+# My Portfolio
 
-Personal portfolio. Step 1: a cinematic, scroll-controlled 3D hero.
+A responsive, dependency-free portfolio for Alfiya S.
 
-## Run locally
+## Preview
 
-```bash
-npm install
-npm run dev        # http://localhost:5173
-npm run build      # production build in dist/
-npm run preview    # serve the production build
-```
+Open `index.html` directly in a browser, or serve the folder with any static HTTP server.
 
-## Editing content
+## Editing
 
-All hero copy, stage text and career facts live in `src/content/hero.js`.
-Stage timing, camera keyframes and scroll length live in `src/components/hero/journey.js`.
-Scene sizes, palette, camera framing and per-device budgets live in `src/components/hero/scene/config.js`.
+- Text and links: `index.html`
+- Layout, colors, and responsive styles: `styles.css`
+- Hero portrait: `assets/images/alfiya-cutout.webp` (background removed)
+- Hero wall and leaves: `assets/images/hero-wall.webp`
+- Round avatar: `assets/images/alfiya-avatar.webp`
+- Project screenshots: `assets/images/project-*.webp`
+- Card pictures: `assets/images/card-*.webp`
+
+The large PNG files in `assets/images` are the originals and are not loaded by the page.

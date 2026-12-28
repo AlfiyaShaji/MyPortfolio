@@ -3,22 +3,240 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#05070f" />
-    <title>Alfiya S - GenAI Mentor · Full-Stack Developer</title>
-    <meta name="description" content="I build web applications, work across the full stack, and help learners explore modern development and generative AI." />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#e6cfb5" />
+    <title>Alfiya S | AI &amp; Full-Stack Developer | Generative AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Alfiya S, an AI and Full-Stack Developer specializing in Python, Django, Generative AI, LLMs, and AI-powered application development."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div id="root">
-      <!-- Replaced by React on load. Only visible if this file is opened without Vite. -->
-      <p style="font-family: system-ui, sans-serif; color: #9aa5c7; padding: 2rem">
-        This page must be served by Vite. In a terminal, run <code>npm run dev</code> in the project
-        folder and open <strong>http://localhost:5173</strong>.
-      </p>
-    </div>
-    <script type="module" src="/src/main.jsx"></script>
+    <main>
+      <section id="top" class="hero" aria-labelledby="hero-title">
+        <div class="scene" aria-hidden="true">
+          <img class="wall" src="./assets/images/hero-wall.webp" alt="" />
+          <img class="figure" src="./assets/images/alfiya-cutout.webp" alt="" />
+        </div>
+
+        <details class="menu">
+          <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+          <nav aria-label="Page">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#mentoring">Mentoring</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </details>
+
+        <div class="profile">
+          <img class="avatar" src="./assets/images/alfiya-avatar.webp" alt="Portrait of Alfiya S" />
+          <h1 id="hero-title">
+            Alfiya S
+            <svg class="badge" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m12 1 2.700 2.100 3.400-.3 1 3.200 2.900 1.800-1.100 3.200 1.100 3.200-2.900 1.800-1 3.200-3.400-.3L12 21l-2.700-2.100-3.400.3-1-3.200L2 14.200 3.100 11 2 7.800 4.900 6l1-3.200 3.400.3Z" />
+              <path class="tick" d="m8 11.200 2.800 2.800 5.200-5.600" />
+            </svg>
+          </h1>
+          <p class="role">AI <i>·</i> Full-Stack <i>·</i> GenAI Mentor</p>
+          <p class="summary">
+            Building intelligent solutions with AI &amp; code, turning complex ideas into practical
+            apps ✨
+          </p>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/alfiya-s-14b957219/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.3H3.2V21h3.3V8.3ZM4.85 3A1.92 1.92 0 1 0 4.85 6.84 1.92 1.92 0 0 0 4.85 3ZM21 13.72c0-3.83-2.04-5.61-4.76-5.61-2.2 0-3.18 1.21-3.73 2.06V8.3H9.18V21h3.33v-6.29c0-1.66.31-3.27 2.37-3.27 2.03 0 2.06 1.9 2.06 3.38V21H20.27v-7.28Z" /></svg></a>
+            <a href="https://github.com/AlfiyaShaji" target="_blank" rel="noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A10 10 0 0 0 8.84 21.67c.5.09.68-.22.68-.48v-1.87c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.55 9.55 0 0 1 12 7.7c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86V21.2c0 .27.18.58.69.48A10 10 0 0 0 12 2.2Z" /></svg></a>
+          </div>
+        </div>
+
+        <nav class="cards" aria-label="Expertise">
+          <a class="card" href="#ai">
+            <img src="./assets/images/card-ai.webp" alt="" />
+            <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></span>
+            <span class="card-text">
+              <strong>AI Applications</strong>
+              <small>GenAI &amp; LLMs</small>
+            </span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a>
+          <a class="card" href="#fullstack">
+            <img src="./assets/images/card-fullstack.webp" alt="" />
+            <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></span>
+            <span class="card-text">
+              <strong>Full-Stack</strong>
+              <small>Python &amp; Django</small>
+            </span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a>
+          <a class="card" href="#automation">
+            <img src="./assets/images/card-automation.webp" alt="" />
+            <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></span>
+            <span class="card-text">
+              <strong>AI Automation</strong>
+              <small>Smarter workflows</small>
+            </span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a>
+          <a class="card" href="#mentoring">
+            <img src="./assets/images/card-mentoring.webp" alt="" />
+            <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></span>
+            <span class="card-text">
+              <strong>GenAI Mentor</strong>
+              <small>Learn by building</small>
+            </span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a>
+        </nav>
+      </section>
+
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="about-intro">
+          <h2 id="about-title">About me</h2>
+          <div>
+            <p class="lead">
+              I'm a Computer Science Engineer and Full-Stack Developer who builds intelligent
+              applications for real-world problems.
+            </p>
+            <p>
+              My work brings together software development and Generative AI. I'm most interested in
+              how large language models and automation can make everyday applications smarter, more
+              useful, and more efficient.
+            </p>
+            <p>
+              I enjoy learning, trying new tools, and sharing what I find. I believe in building
+              technology with purpose, combining creativity and problem-solving.
+            </p>
+          </div>
+        </div>
+        <dl id="expertise">
+          <div id="ai">
+            <dt>AI application development</dt>
+            <dd>AI-powered applications using Generative AI and LLMs, made useful for everyday tasks.</dd>
+          </div>
+          <div id="fullstack">
+            <dt>Full-stack development</dt>
+            <dd>Functional, user-focused products with Python, Django, FastAPI, and JavaScript.</dd>
+          </div>
+          <div id="automation">
+            <dt>AI automation</dt>
+            <dd>Exploring how AI can take on repetitive work and make software more efficient.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <img src="./assets/images/project-misteo.webp" width="1120" height="700" loading="lazy" alt="MistEO website home page" />
+            <div>
+              <h3>MistEO website</h3>
+              <p>A company website for a climate fintech, with a private admin area for publishing articles and job openings.</p>
+              <p class="tech">Python, Django, MongoDB</p>
+              <p class="links">
+                <a href="https://github.com/AlfiyaShaji/misteo-project" target="_blank" rel="noreferrer">View code<span class="sr-only"> for MistEO website</span></a>
+              </p>
+            </div>
+          </article>
+          <article class="project">
+            <img src="./assets/images/project-astral-sanctum.webp" width="1120" height="700" loading="lazy" alt="Text adventure game showing a courtyard scene, inventory and map" />
+            <div>
+              <h3>Chronicles of the Astral Sanctum</h3>
+              <p>A text adventure engine with puzzles, traps and saved games. Play it in the terminal or the browser.</p>
+              <p class="tech">Python, Flask, JavaScript</p>
+              <p class="links">
+                <a href="https://github.com/AlfiyaShaji/text-adventure-engine-game" target="_blank" rel="noreferrer">View code<span class="sr-only"> for Chronicles of the Astral Sanctum</span></a>
+              </p>
+            </div>
+          </article>
+          <article class="project">
+            <img src="./assets/images/project-find-santa.webp" width="1120" height="700" loading="lazy" alt="Find Santa game title screen" />
+            <div>
+              <h3>Find Santa</h3>
+              <p>A Christmas match-3 game with quiz questions and a village that players decorate as they go.</p>
+              <p class="tech">JavaScript, CSS, GSAP</p>
+              <p class="links">
+                <a href="https://github.com/AlfiyaShaji/find-santa" target="_blank" rel="noreferrer">View code<span class="sr-only"> for Find Santa</span></a>
+              </p>
+            </div>
+          </article>
+          <article class="project">
+            <img src="./assets/images/project-frontend-hub.webp" width="1120" height="700" loading="lazy" alt="Practice hub listing CSS and JavaScript pages" />
+            <div>
+              <h3>CSS &amp; JS Practice Hub</h3>
+              <p>A live collection of small front-end exercises, sorted by topic so learners can browse them.</p>
+              <p class="tech">HTML, CSS, JavaScript</p>
+              <p class="links">
+                <a href="https://alfiyashaji.github.io/BBX-Frontend/" target="_blank" rel="noreferrer">Open site<span class="sr-only"> for CSS &amp; JS Practice Hub</span></a>
+                <a href="https://github.com/AlfiyaShaji/BBX-Frontend" target="_blank" rel="noreferrer">View code<span class="sr-only"> for CSS &amp; JS Practice Hub</span></a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="band" aria-labelledby="skills-title">
+        <div class="section">
+          <h2 id="skills-title">Skills</h2>
+          <dl class="skills">
+            <div>
+              <dt>AI</dt>
+              <dd>Generative AI, large language models, AI automation, AI application development</dd>
+            </div>
+            <div>
+              <dt>Back end</dt>
+              <dd>Python, Django, FastAPI, Flask, MongoDB</dd>
+            </div>
+            <div>
+              <dt>Front end</dt>
+              <dd>JavaScript, HTML, CSS, responsive design</dd>
+            </div>
+            <div>
+              <dt>Exploring</dt>
+              <dd>Machine learning, new AI tools, intelligent product ideas</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="mentoring" class="section mentoring" aria-labelledby="mentoring-title">
+        <img src="./assets/images/mentoring.webp" width="1200" height="800" loading="lazy" alt="Laptop showing an online mentoring session" />
+        <div>
+          <h2 id="mentoring-title">GenAI mentoring</h2>
+          <p>
+            Alongside development, I work as a GenAI Mentor. I help aspiring developers understand
+            emerging technologies and turn what they learn into working projects.
+          </p>
+          <ul>
+            <li>Understand Generative AI and LLMs in plain terms</li>
+            <li>Build practical projects, step by step</li>
+            <li>Get to know new AI tools by using them</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Have an idea? Let's build it.</h2>
+        <p>
+          Message me about AI applications, <span class="nowrap">full-stack</span> projects, or GenAI mentoring.
+        </p>
+        <div class="actions">
+          <a class="button" href="https://www.linkedin.com/in/alfiya-s-14b957219/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.3H3.2V21h3.3V8.3ZM4.85 3A1.92 1.92 0 1 0 4.85 6.84 1.92 1.92 0 0 0 4.85 3ZM21 13.72c0-3.83-2.04-5.61-4.76-5.61-2.2 0-3.18 1.21-3.73 2.06V8.3H9.18V21h3.33v-6.29c0-1.66.31-3.27 2.37-3.27 2.03 0 2.06 1.9 2.06 3.38V21H20.27v-7.28Z" /></svg>Message on LinkedIn</a>
+          <a class="button button-quiet" href="https://github.com/AlfiyaShaji" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A10 10 0 0 0 8.84 21.67c.5.09.68-.22.68-.48v-1.87c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.55 9.55 0 0 1 12 7.7c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86V21.2c0 .27.18.58.69.48A10 10 0 0 0 12 2.2Z" /></svg>See my GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Alfiya S, AI &amp; Full-Stack Developer</p>
+      <a href="#top">Back to top</a>
+    </footer>
   </body>
 </html>
