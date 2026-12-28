@@ -521,22 +521,6 @@ a {
   color: var(--bronze);
 }
 
-/* The first project is shown larger. */
-.projects .project:first-child {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: 1.7fr 1fr;
-  align-items: center;
-  gap: 48px;
-}
-
-.projects .project:first-child h3 {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: 34px;
-  font-weight: 400;
-}
-
 .band {
   background: #efdcc7;
 }
@@ -777,8 +761,7 @@ a {
   .mentoring,
   .timeline li,
   .more-projects,
-  .projects,
-  .projects .project:first-child {
+  .projects {
     grid-template-columns: 1fr;
   }
 
@@ -790,13 +773,8 @@ a {
     gap: 44px;
   }
 
-  .projects .project:first-child,
   .mentoring {
     gap: 24px;
-  }
-
-  .projects .project:first-child h3 {
-    font-size: 28px;
   }
 
   .skills div {
