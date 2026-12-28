@@ -1,51 +1,88 @@
-/* Career milestones, oldest first. Edit the text here; the page builds itself from this list. */
+/* Career milestones, oldest first. Edit the text here; the page builds itself from this list.
+   The scene is drawn for six milestones. */
 window.CAREER_MILESTONES = [
   {
     id: "wordpress",
     title: "WordPress Developer",
     meta: "Tealcore Ventures, September to November 2024",
     summary: "Built and customised websites with themes, plugins and page builders.",
+    details: [
+      "Set up and styled WordPress sites with page builders, themes and plugins.",
+      "Helped with responsive layouts, content updates and on-page SEO.",
+    ],
+    tagLabel: "Technologies",
     tags: ["WordPress", "WooCommerce", "Elementor"],
     image: "./assets/images/career/wordpress.webp",
+    size: [215, 179],
   },
   {
     id: "web",
     title: "Web Developer",
     meta: "Tealcore Ventures, December 2024 to May 2025",
     summary: "Created responsive websites using modern frontend technologies.",
+    details: [
+      "Built and maintained websites with a focus on responsive layouts and user experience.",
+      "Customised WordPress and WooCommerce sites.",
+    ],
+    tagLabel: "Technologies",
     tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     image: "./assets/images/career/web.webp",
+    size: [216, 171],
   },
   {
     id: "fullstack",
     title: "Full-Stack Developer",
     meta: "PRception, June 2025 to May 2026",
     summary: "Connected user interfaces with backend functionality and database systems.",
+    details: [
+      "Worked across frontend interfaces, backend functionality and website features.",
+      "Fixed issues and helped maintain and refine web projects.",
+    ],
+    tagLabel: "Technologies",
     tags: ["Python", "Django", "JavaScript", "MySQL"],
     image: "./assets/images/career/fullstack.webp",
+    size: [223, 179],
   },
   {
     id: "ai-interface",
     title: "AI Interface Developer",
     meta: "Project: ProcrastinaAI",
     summary: "Designed ProcrastinaAI, an AI-powered productivity and task management concept.",
+    details: [
+      "Covers task management, goal tracking and productivity insights.",
+      "Explores AI-assisted task guidance and personalised recommendations in a responsive interface.",
+    ],
+    tagLabel: "Focus",
     tags: ["AI-powered interfaces", "User experience", "Intelligent interactions"],
     image: "./assets/images/career/ai-interface.webp",
+    size: [199, 182],
   },
   {
     id: "fullstack-ai",
     title: "Full-Stack AI Developer",
     meta: "Project: DeepCampus",
     summary: "Built DeepCampus, a campus placement platform with real-time interview analysis support.",
+    details: [
+      "Connects students, institutions and recruiters in one placement workflow.",
+      "Includes job vacancies, candidate applications, selection and real-time interview analysis support.",
+    ],
+    tagLabel: "Technologies",
     tags: ["Python", "Django", "AI integration", "MySQL"],
     image: "./assets/images/career/fullstack-ai.webp",
+    size: [196, 214],
   },
   {
     id: "mentor",
     title: "GenAI Mentor",
     meta: "Blackbox Learning, May 2026 to present",
     summary: "Helping learners understand Generative AI, explore modern AI tools and build practical projects.",
+    details: [
+      "Guides learners through programming, full-stack development and Generative AI.",
+      "Supports them with coding challenges, debugging and project development.",
+    ],
+    tagLabel: "Focus",
     tags: ["Generative AI", "LLMs", "AI tools", "Mentoring", "Project guidance"],
     image: "./assets/images/career/mentor.webp",
+    size: [247, 210],
   },
 ];
