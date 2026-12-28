@@ -1,0 +1,11 @@
+/* TEAM */
+Name: Alfiya S
+Role: AI & Full-Stack Developer, GenAI Mentor
+LinkedIn: https://www.linkedin.com/in/alfiya-s-14b957219/
+GitHub: https://github.com/AlfiyaShaji
+
+/* SITE */
+Last update: 2026/12/28
+Language: English
+Standards: HTML5, CSS3
+Fonts: DM Serif Display, Figtree (Google Fonts)

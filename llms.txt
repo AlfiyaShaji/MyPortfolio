@@ -1,0 +1,17 @@
+# Alfiya S
+
+> Portfolio of Alfiya S, an AI and Full-Stack Developer and GenAI mentor working with Python, Django, Generative AI, and LLMs.
+
+Alfiya S is a Computer Science Engineer, Full-Stack Developer, and Generative AI Enthusiast who builds intelligent applications that solve real-world problems. The portfolio is a single page. The best way to get in touch is LinkedIn.
+
+## Expertise
+
+- [AI application development](https://your-domain.example/#ai): AI-powered applications using Generative AI and LLMs, made useful for everyday tasks
+- [Full-stack development](https://your-domain.example/#fullstack): Functional, user-focused products with Python, Django, FastAPI, and JavaScript
+- [AI automation](https://your-domain.example/#automation): Exploring how AI can make everyday software smarter and more efficient
+- [GenAI mentoring](https://your-domain.example/#mentoring): Helping aspiring developers understand new technologies and build practical projects
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/alfiya-s-14b957219/): Professional profile and contact
+- [GitHub](https://github.com/AlfiyaShaji): Code and projects
