@@ -382,40 +382,62 @@ a {
   clip-path: inset(50%);
 }
 
-.about-intro {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 32px 64px;
-}
-
-.about-intro p {
-  max-width: 62ch;
-  margin: 18px 0 0;
-}
-
-.about-intro .lead {
-  margin: 0 0 26px;
+.about .lead {
+  max-width: 24em;
+  margin: 36px 0 0;
   color: var(--ink);
-  font-size: clamp(23px, 2.3vw, 30px);
-  line-height: 1.35;
-  text-wrap: pretty;
+  font-size: clamp(29px, 3.7vw, 52px);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
 }
 
+.about .lead span {
+  white-space: nowrap;
+}
+
+.about-more {
+  max-width: 940px;
+  margin: 44px 0 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 48px;
+}
+
+.about-more p {
+  margin: 0;
+}
+
+/* Each card's 3D block sits half out of the top edge */
 .about dl {
-  margin-top: 64px;
+  margin-top: 132px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 32px 48px;
+  gap: 24px;
 }
 
 .about dl div {
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-  scroll-margin-top: 40px;
+  padding: 0 30px 32px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  scroll-margin-top: 110px;
+}
+
+.about dt {
+  font-size: 21px;
+}
+
+.about dt img {
+  width: 148px;
+  height: auto;
+  margin: -70px 0 14px -14px;
+  display: block;
 }
 
 .about dd {
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 .about dl div:target {
@@ -1265,6 +1287,21 @@ a {
   transition: none;
 }
 
+@media (max-height: 720px) {
+  .is-stacking .section .skills {
+    margin-top: 16px;
+  }
+
+  .is-stacking .skills > div {
+    padding: 8px 0;
+  }
+
+  .is-stacking .skills dd {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+}
+
 .stack-platform {
   position: absolute;
   z-index: -1;
@@ -1496,7 +1533,7 @@ a {
     padding-block: 60px;
   }
 
-  .about-intro,
+  .about-more,
   .about dl,
   .mentoring,
   .timeline li,
@@ -1505,7 +1542,12 @@ a {
   }
 
   .about dl {
-    margin-top: 44px;
+    margin-top: 104px;
+    gap: 80px;
+  }
+
+  .about dl div {
+    padding-inline: 24px;
   }
 
   .projects {

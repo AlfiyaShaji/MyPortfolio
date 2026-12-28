@@ -1,6 +1,6 @@
 /* Skills as a tech stack that builds itself.
    Wide screens: the section pins, loose blocks drift about, and scrolling lands them
-   one group at a time as layers of a 3D stack.
+   layer by layer as a 3D pyramid: 6, 5, 4, 3, 2, 1.
    Smaller screens: the blocks stay in rows and drop into place.
    Without GSAP, or with reduced motion, the rows are simply shown. */
 (() => {
@@ -9,12 +9,19 @@
   gsap.registerPlugin(ScrollTrigger);
 
   const pin = section.querySelector(".section");
-  // The last row in the list is the bottom layer.
-  const layers = [...section.querySelectorAll(".skills > div")]
+  // The last group in the list is the bottom of the pyramid.
+  const groups = [...section.querySelectorAll(".skills > div")]
     .filter((row) => row.querySelector(".skill-blocks"))
     .reverse()
-    .map((row) => ({ row, blocks: [...row.querySelectorAll(".skill-blocks li")] }));
-  const all = layers.flatMap(({ blocks }) => blocks);
+    .map((row) => [...row.querySelectorAll(".skill-blocks li")]);
+  const all = groups.flat();
+  const rows = groups.map(([block]) => block.closest(".skills > div"));
+
+  // Each layer has one block fewer than the layer below it.
+  const layers = [];
+  for (let start = 0, size = groups[0].length; start < all.length; start += size, size = Math.max(1, size - 1)) {
+    layers.push(all.slice(start, start + size));
+  }
 
   // Sizes in the units the pictures were rendered in (a block is 2 units wide).
   const ACROSS = 1.879; // shift per block along a layer
@@ -23,7 +30,7 @@
   const PICTURE = 2.9;
   const PLATFORM = 14;
   const LIST_WIDTH = 0.29;
-  const SCROLL_PER_LAYER = 640; // higher is slower
+  const SCROLL_PER_LAYER = 600; // higher is slower
 
   const media = gsap.matchMedia();
 
@@ -45,9 +52,9 @@
         const height = window.innerHeight;
         const left = width * LIST_WIDTH;
         stage = { left, width: width - left, height };
-        unit = Math.min(stage.width / PLATFORM, (height * 0.92) / 12.8);
+        unit = Math.min(stage.width / PLATFORM, (height * 0.94) / 14.4);
         centre = left + stage.width / 2;
-        base = height / 2 + 2.87 * unit;
+        base = height / 2 + 3.68 * unit;
         pin.style.setProperty("--block", `${PICTURE * unit}px`);
         pin.style.setProperty("--platform", `${PLATFORM * unit}px`);
       };
@@ -64,7 +71,7 @@
       };
 
       const slots = new Map();
-      layers.forEach(({ blocks }, level) =>
+      layers.forEach((blocks, level) =>
         blocks.forEach((block, i) => {
           const along = i - (blocks.length - 1) / 2;
           slots.set(block, {
@@ -75,11 +82,16 @@
         })
       );
 
-      const light = (time) =>
-        layers.forEach(({ row }, i) => {
-          row.classList.toggle("is-built", time > i + 0.6);
-          row.classList.toggle("is-active", time > i + 0.6 && time <= i + 1.6);
+      // Light up each group in the list as its layers land.
+      const layerRows = layers.map(([block]) => block.closest(".skills > div"));
+      const light = (time) => {
+        const landed = layerRows.filter((_, i) => time > i + 0.6);
+        const current = time <= layers.length + 0.6 ? landed[landed.length - 1] : null;
+        rows.forEach((row) => {
+          row.classList.toggle("is-built", landed.includes(row));
+          row.classList.toggle("is-active", row === current);
         });
+      };
 
       const timeline = gsap.timeline({
         defaults: { ease: "none" },
@@ -114,7 +126,7 @@
       };
       gsap.ticker.add(float);
 
-      layers.forEach(({ blocks }, level) =>
+      layers.forEach((blocks, level) =>
         blocks.forEach((block, i) => {
           const slot = slots.get(block);
           const n = all.indexOf(block);
@@ -158,7 +170,7 @@
       );
 
       // Once complete, a ripple runs across the stack.
-      layers.forEach(({ blocks }, level) =>
+      layers.forEach((blocks, level) =>
         blocks.forEach((block, i) => {
           const at = layers.length + 0.35 + (i + level) * 0.06;
           const extra = extras[all.indexOf(block)];
@@ -173,7 +185,7 @@
         gsap.ticker.remove(float);
         gsap.set(section.querySelectorAll(".skill-blocks img"), { clearProps: "transform" });
         section.classList.remove("is-stacking");
-        layers.forEach(({ row }) => row.classList.remove("is-built", "is-active"));
+        rows.forEach((row) => row.classList.remove("is-built", "is-active"));
         platform.remove();
         pin.style.removeProperty("--block");
         pin.style.removeProperty("--platform");
@@ -184,7 +196,7 @@
   media.add(
     "((max-width: 959.98px) or (max-height: 559.98px)) and (prefers-reduced-motion: no-preference)",
     () => {
-      layers.forEach(({ blocks }) =>
+      groups.forEach((blocks) =>
         gsap.from(blocks, {
           y: -70,
           rotation: -8,
