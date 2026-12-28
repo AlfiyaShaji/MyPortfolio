@@ -4,14 +4,14 @@
   const data = window.CAREER_MILESTONES;
   if (!root || !data) return;
 
-  // Where each podium sits in the 1240 x 800 scene, and how far along the gold line it is.
+  // Where each podium sits in the 1500 x 710 scene, and how far along the gold line it is.
   const SCENE = [
-    { x: 130, y: 600, line: 0.057, text: "above" },
-    { x: 335, y: 548, line: 0.253, text: "below" },
-    { x: 530, y: 450, line: 0.446, text: "above" },
-    { x: 730, y: 400, line: 0.638, text: "below" },
-    { x: 925, y: 315, line: 0.84, text: "above" },
-    { x: 1105, y: 278, line: 1, text: "below" },
+    { x: 140, y: 530, line: 0.075, text: "above" },
+    { x: 386, y: 474, line: 0.257, text: "below" },
+    { x: 632, y: 418, line: 0.447, text: "above" },
+    { x: 878, y: 362, line: 0.629, text: "below" },
+    { x: 1124, y: 306, line: 0.819, text: "above" },
+    { x: 1370, y: 250, line: 1, text: "below" },
   ];
   const list = root.querySelector(".journey-list");
   const dialog = root.querySelector(".journey-dialog");
@@ -108,7 +108,7 @@
     ScrollTrigger.create({ trigger, start: "top bottom", end: "bottom top", onToggle: (self) => tween.paused(!self.isActive) });
   };
 
-  const wide = "(min-width: 1080px) and (prefers-reduced-motion: no-preference)";
+  const wide = "(min-width: 1200px) and (prefers-reduced-motion: no-preference)";
   media.add(wide, () => {
     const scene = root.querySelector(".journey-scene");
     const road = root.querySelector(".journey-road");
@@ -123,7 +123,7 @@
       lines.forEach((path) => (path.style.strokeDashoffset = 1 - line));
       items.forEach(({ li }, i) => li.classList.toggle("is-done", line >= SCENE[i].line - 0.004));
     };
-    const roadX = (i) => (i === last ? 100 : ((SCENE[i].x + 100 + 118) / 1520) * 100);
+    const roadX = (i) => (i === last ? 100 : ((SCENE[i].x + 80 + 100) / 1680) * 100);
     const reveal = (timeline, { base, art, text, button }, at) => {
       timeline
         .fromTo(button, { opacity: 0, pointerEvents: "none" }, { opacity: 1, pointerEvents: "auto", duration: 0.2 }, at)
@@ -167,7 +167,7 @@
     };
   });
 
-  media.add("(max-width: 1079px) and (prefers-reduced-motion: no-preference)", () => {
+  media.add("(max-width: 1199px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.fromTo(root.querySelector(".journey-track span"), { scaleY: 0 }, {
       scaleY: 1, ease: "none", scrollTrigger: { trigger: list, start: "top 65%", end: "bottom 65%", scrub: 0.4 },
     });
