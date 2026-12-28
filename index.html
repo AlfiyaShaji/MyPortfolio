@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#e6cfb5" />
+    <meta name="theme-color" content="#0b1020" />
     <title>Alfiya S | AI &amp; Full-Stack Developer | Generative AI Enthusiast</title>
     <meta
       name="description"
@@ -29,6 +29,7 @@
           <summary aria-label="Menu"><span></span><span></span><span></span></summary>
           <nav aria-label="Page">
             <a href="#about">About</a>
+            <a href="#career">Career journey</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
@@ -119,43 +120,6 @@
             </p>
           </div>
         </div>
-        <div class="career">
-          <div class="career-title">
-            <h3 id="career-path">My career path</h3>
-            <p>From building WordPress sites to mentoring in Generative AI.</p>
-          </div>
-          <picture>
-            <source media="(min-width: 700px)" srcset="./assets/images/career-path.webp" width="2352" height="1240" />
-            <img src="./assets/images/career-path-tall.webp" width="800" height="1280" loading="lazy" alt="" />
-          </picture>
-          <ol class="path" aria-labelledby="career-path">
-            <li>
-              <h4>WordPress Developer</h4>
-              <p>Built and customised websites with themes, plugins and page builders.</p>
-            </li>
-            <li>
-              <h4>Web Developer</h4>
-              <p>Made responsive sites with HTML, CSS, JavaScript and Bootstrap.</p>
-            </li>
-            <li>
-              <h4>Full-Stack Developer</h4>
-              <p>Joined up user interfaces with server-side features.</p>
-            </li>
-            <li>
-              <h4>AI Interface Developer</h4>
-              <p>Designed ProcrastinaAI, a productivity concept guided by AI.</p>
-            </li>
-            <li>
-              <h4>Full-Stack AI Developer</h4>
-              <p>Built DeepCampus, a placement platform with interview analysis support.</p>
-            </li>
-            <li aria-current="step">
-              <h4>GenAI Mentor</h4>
-              <p>Now helping learners build their own projects with Generative AI.</p>
-            </li>
-          </ol>
-        </div>
-
         <dl id="expertise">
           <div id="ai">
             <dt>AI application development</dt>
@@ -170,6 +134,41 @@
             <dd>Exploring how AI can take on repetitive work and make software more efficient.</dd>
           </div>
         </dl>
+      </section>
+
+      <section id="career" class="journey" aria-labelledby="career-title">
+        <div class="journey-pin">
+          <div class="journey-scene">
+            <header class="journey-head">
+              <h2 id="career-title">My career journey</h2>
+              <p>From WordPress sites to mentoring in Generative AI. Select a step to see more.</p>
+            </header>
+            <div class="journey-road" aria-hidden="true">
+              <picture>
+                <source media="(min-width: 1080px)" srcset="./assets/images/career/path.webp" />
+                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <svg class="journey-line" viewBox="0 0 1240 800" aria-hidden="true">
+              <path class="line-glow" pathLength="1" d="M62 640L80.7 638.8L99.4 638L118.1 635.9L140.1 629.2L167.4 611.7L194.8 590.9L224 575.3L252 571.7L280.1 574.5L309 579L337.5 581.2L365.1 581.5L392.9 581L419.3 577.7L447.2 567.2L474.3 543.4L498.5 514.1L524.6 487.2L550.9 468.2L577.6 450.3L605.7 435.6L634.7 427.4L661.4 426.6L689.3 429.3L717.4 432.5L744.9 433.8L772.7 435.8L800 436.5L825.3 433.2L854.9 417.8L880.5 392.2L905.2 364.7L931.4 343.9L955.1 328L979.7 313.7L1005.3 303.7L1030.1 300.6L1054.7 302.8L1079.9 307.3L1105 311.1" />
+              <path class="line-core" pathLength="1" d="M62 640L80.7 638.8L99.4 638L118.1 635.9L140.1 629.2L167.4 611.7L194.8 590.9L224 575.3L252 571.7L280.1 574.5L309 579L337.5 581.2L365.1 581.5L392.9 581L419.3 577.7L447.2 567.2L474.3 543.4L498.5 514.1L524.6 487.2L550.9 468.2L577.6 450.3L605.7 435.6L634.7 427.4L661.4 426.6L689.3 429.3L717.4 432.5L744.9 433.8L772.7 435.8L800 436.5L825.3 433.2L854.9 417.8L880.5 392.2L905.2 364.7L931.4 343.9L955.1 328L979.7 313.7L1005.3 303.7L1030.1 300.6L1054.7 302.8L1079.9 307.3L1105 311.1" />
+            </svg>
+            <div class="journey-track" aria-hidden="true"><span></span></div>
+            <!-- Milestones are built from assets/js/career-data.js -->
+            <ol class="journey-list"></ol>
+            <noscript><p>My roles are listed in the Experience section below.</p></noscript>
+          </div>
+        </div>
+        <dialog class="journey-dialog" aria-labelledby="journey-dialog-title">
+          <button class="journey-close" type="button" aria-label="Close details">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+          </button>
+          <div class="journey-panel"></div>
+          <div class="journey-steps">
+            <button type="button" data-step="-1">Previous</button>
+            <button type="button" data-step="1">Next</button>
+          </div>
+        </dialog>
       </section>
 
       <section id="experience" class="section" aria-labelledby="experience-title">
@@ -345,5 +344,10 @@
       <p>Alfiya S, AI &amp; Full-Stack Developer in Thiruvananthapuram, Kerala</p>
       <a href="#top">Back to top</a>
     </footer>
+
+    <script src="./assets/js/vendor/gsap.min.js" defer></script>
+    <script src="./assets/js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="./assets/js/career-data.js" defer></script>
+    <script src="./assets/js/career.js" defer></script>
   </body>
 </html>
