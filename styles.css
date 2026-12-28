@@ -377,6 +377,114 @@ a {
   text-wrap: pretty;
 }
 
+/* Career path: a staircase on wide screens, a vertical line on small ones */
+.path-title {
+  margin: 72px 0 0;
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.path {
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.path li {
+  position: relative;
+  padding: 0 0 28px 28px;
+  border-left: 3px solid #cda27e;
+}
+
+.path li::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -9px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #cda27e;
+}
+
+.path li:last-child {
+  padding-bottom: 0;
+  border-color: transparent;
+}
+
+.path li:last-child::before {
+  background: var(--bronze);
+  box-shadow: 0 0 0 5px #ecd3ba;
+}
+
+.path h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.path li:last-child h4 {
+  color: var(--bronze);
+}
+
+.path p {
+  max-width: 46ch;
+  margin: 6px 0 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (min-width: 1000px) {
+  .path {
+    margin-top: -8px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: start;
+  }
+
+  .path li,
+  .path li:last-child {
+    --rise: 34px;
+    margin-top: calc((6 - var(--step)) * var(--rise));
+    padding: 18px 14px 0 16px;
+    border: 0;
+    border-top: 3px solid #cda27e;
+  }
+
+  .path li:nth-child(1) { --step: 1; }
+  .path li:nth-child(2) { --step: 2; }
+  .path li:nth-child(3) { --step: 3; }
+  .path li:nth-child(4) { --step: 4; }
+  .path li:nth-child(5) { --step: 5; }
+  .path li:nth-child(6) { --step: 6; }
+
+  /* The riser that joins each step to the one before it */
+  .path li::before,
+  .path li:last-child::before {
+    top: -3px;
+    left: 0;
+    width: 3px;
+    height: calc(var(--rise) + 3px);
+    border-radius: 0;
+    background: #cda27e;
+    box-shadow: none;
+  }
+
+  .path li:first-child::before {
+    display: none;
+  }
+
+  .path li:first-child {
+    padding-left: 0;
+  }
+
+  .path li:last-child {
+    border-top-color: var(--bronze);
+  }
+}
+
 .about dl {
   margin-top: 64px;
   display: grid;
