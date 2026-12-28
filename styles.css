@@ -23,6 +23,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Lenis does the smoothing when it is running (smooth-scroll.js) */
+html.lenis {
+  scroll-behavior: auto;
+}
+
 body {
   margin: 0;
   background: var(--bg);
@@ -1152,30 +1157,122 @@ a {
 
 .band .section {
   padding-block: 88px;
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 32px 64px;
+}
+
+.section .skills {
+  margin-top: 32px;
 }
 
 .skills div {
-  padding: 20px 0;
+  padding: 24px 0;
   display: grid;
-  grid-template-columns: 130px 1fr;
-  align-items: baseline;
-  gap: 24px;
-  border-bottom: 1px solid var(--line);
-}
-
-.skills div:first-child {
-  padding-top: 8px;
-}
-
-.skills div:last-child {
-  border: 0;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  gap: 12px 24px;
+  border-top: 1px solid var(--line);
 }
 
 .skills dd {
+  grid-column: 2;
   color: var(--ink);
+}
+
+.skill-blocks {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  list-style: none;
+}
+
+.skill-blocks img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 220ms ease;
+}
+
+.skill-blocks img:hover {
+  transform: translateY(-8px);
+}
+
+@media (max-width: 999px) {
+  .skills div {
+    grid-template-columns: 1fr;
+  }
+
+  .skills dd {
+    grid-column: 1;
+  }
+}
+
+/* Added by skills.js on wide screens: a list on the left, the stack on the right */
+.is-stacking .section {
+  position: relative;
+  height: 100vh;
+  padding-block: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  isolation: isolate;
+}
+
+.is-stacking .skills {
+  width: 26%;
+}
+
+.is-stacking .skills > div {
+  padding: 15px 0;
+  display: block;
+}
+
+.is-stacking .skills dt {
+  color: var(--body);
+  font-size: 19px;
+  transform-origin: 0 50%;
+  transition: color 300ms ease, transform 300ms ease;
+}
+
+.is-stacking .skills dd {
+  color: var(--body);
+  font-size: 15px;
+}
+
+.is-stacking .is-built dt {
+  color: var(--ink);
+}
+
+.is-stacking .is-active dt {
+  transform: scale(1.3);
+}
+
+.is-stacking .skill-blocks {
+  display: block;
+}
+
+.is-stacking .skill-blocks li {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--block);
+  padding: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.is-stacking .skill-blocks img {
+  transition: none;
+}
+
+.stack-platform {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: var(--platform);
+  max-width: none;
+  height: auto;
 }
 
 .mentoring {
@@ -1401,7 +1498,6 @@ a {
 
   .about-intro,
   .about dl,
-  .band .section,
   .mentoring,
   .timeline li,
   .projects {
@@ -1425,9 +1521,9 @@ a {
     gap: 24px;
   }
 
-  .skills div {
-    grid-template-columns: 1fr;
-    gap: 4px;
+  .skill-blocks {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
   }
 
   .contact {
