@@ -19,7 +19,7 @@ window.CAREER_MILESTONES = [
     id: "web",
     title: "Web Developer",
     meta: "Tealcore Ventures, December 2024 to May 2025",
-    summary: "Created responsive websites using modern frontend technologies.",
+    summary: "Created responsive websites using modern front-end technologies.",
     details: [
       "Built and maintained websites with a focus on responsive layouts and user experience.",
       "Customised WordPress and WooCommerce sites.",
@@ -33,9 +33,9 @@ window.CAREER_MILESTONES = [
     id: "fullstack",
     title: "Full-Stack Developer",
     meta: "PRception, June 2025 to May 2026",
-    summary: "Connected user interfaces with backend functionality and database systems.",
+    summary: "Connected user interfaces with back-end functionality and database systems.",
     details: [
-      "Worked across frontend interfaces, backend functionality and website features.",
+      "Worked across front-end interfaces, back-end functionality and website features.",
       "Fixed issues and helped maintain and refine web projects.",
     ],
     tagLabel: "Technologies",
